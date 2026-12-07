@@ -1,0 +1,6 @@
+{
+  "name": "Varuune Skincare.co | Luxury Beauty & Wellness",
+  "description": "Nourish. Glow. Elevate. Premium skincare, haircare and body wellness products in Uganda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
